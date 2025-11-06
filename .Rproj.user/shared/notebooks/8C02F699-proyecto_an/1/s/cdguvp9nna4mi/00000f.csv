@@ -1,0 +1,7 @@
+"0",""
+"0","DataTransform <- DataTransform %>%"
+"0","  mutate("
+"0","    elevation_rain_ratio = norm_elevation_m / (norm_historical_rainfall_intensity_mm_hr + 0.001),"
+"0","    drainage_rain_index = norm_drainage_density_km_per_km2 * norm_historical_rainfall_intensity_mm_hr,"
+"0","    proximity_index = 1 / (norm_storm_drain_proximity_m + 0.01)"
+"0","  )"
